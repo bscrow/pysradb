@@ -5,73 +5,244 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>pysradb.sradb &#8212; pysradb 0.10.5-dev0 documentation</title>
-    <link rel="stylesheet" href="../../_static/alabaster.css" type="text/css" />
-    <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKQZFCEENZ"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            
+            gtag('config', 'G-CKQZFCEENZ');
+            
+        </script>
+    
+    <title>pysradb.sradb &#8212; pysradb 1.0.1 documentation</title>
+    
+  <link href="../../_static/css/theme.css" rel="stylesheet">
+  <link href="../../_static/css/index.ff1ffe594081f20da1ef19478df9384b.css" rel="stylesheet">
+
+    
+  <link rel="stylesheet"
+    href="../../_static/vendor/fontawesome/5.13.0/css/all.min.css">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../../_static/vendor/fontawesome/5.13.0/webfonts/fa-solid-900.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../../_static/vendor/fontawesome/5.13.0/webfonts/fa-brands-400.woff2">
+
+    
+      
+
+    
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/css/blank.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx_tabs/semantic-ui-2.4.1/segment.min.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx_tabs/semantic-ui-2.4.1/menu.min.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx_tabs/semantic-ui-2.4.1/tab.min.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx_tabs/tabs.css" />
-    <script id="documentation_options" data-url_root="../../" src="../../_static/documentation_options.js"></script>
+    <link rel="stylesheet" type="text/css" href="../../_static/tabs.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/panels-main.c949a650a448cc0ae9fd3441c0e17fb0.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/panels-variables.06eb56fa6e07937060861dad626602ad.css" />
+    
+  <link rel="preload" as="script" href="../../_static/js/index.be7d3bbb2ef33a8344ce.js">
+
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
     <script src="../../_static/jquery.js"></script>
     <script src="../../_static/underscore.js"></script>
     <script src="../../_static/doctools.js"></script>
-    <script src="../../_static/language_data.js"></script>
-    <script src="../../_static/sphinx_tabs/semantic-ui-2.4.1/tab.min.js"></script>
-    <script src="../../_static/sphinx_tabs/tabs.js"></script>
+    <script src="../../_static/tabs.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-   
-  <link rel="stylesheet" href="../../_static/custom.css" type="text/css" />
-  
-  
-  <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="docsearch:language" content="None">
+    
 
-  </head><body>
-  
+    <!-- Google Analytics -->
+    
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CKQZFCEENZ"></script>
+<script>
+                    window.dataLayer = window.dataLayer || [];
+                    function gtag(){ dataLayer.push(arguments); }
+                    gtag('js', new Date());
+                    gtag('config', 'G-CKQZFCEENZ');
+                </script>
 
-    <div class="document">
-      <div class="documentwrapper">
-        <div class="bodywrapper">
+  </head>
+  <body data-spy="scroll" data-target="#bd-toc-nav" data-offset="80">
+    
+    <div class="container-fluid" id="banner"></div>
+
+    
+    <nav class="navbar navbar-light navbar-expand-lg bg-light fixed-top bd-navbar" id="navbar-main"><div class="container-xl">
+
+  <div id="navbar-start">
+    
+    
+
+<a class="navbar-brand" href="../../index.html">
+  <img src="../../_static/pysradb_v3.png" class="logo" alt="logo">
+</a>
+
+
+    
+  </div>
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-collapsible" aria-controls="navbar-collapsible" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  
+  <div id="navbar-collapsible" class="col-lg-9 collapse navbar-collapse">
+    <div id="navbar-center" class="mr-auto">
+      
+      <div class="navbar-center-item">
+        <ul id="navbar-main-elements" class="navbar-nav">
+    <li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../installation.html">
+  Installation
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../quickstart.html">
+  Quickstart
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../cmdline.html">
+  CLI
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../python-api-usage.html">
+  Python API
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../case_studies.html">
+  Case Studies
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../commands.html">
+  API Documentation
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../contributing.html">
+  Contributing
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../authors.html">
+  Credits
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../history.html">
+  History
+ </a>
+</li>
+
+<li class="toctree-l1 nav-item">
+ <a class="reference internal nav-link" href="../../modules.html">
+  pysradb
+ </a>
+</li>
+
+    
+</ul>
+      </div>
+      
+    </div>
+
+    <div id="navbar-end">
+      
+      <div class="navbar-end-item">
+        <ul id="navbar-icon-links" class="navbar-nav" aria-label="Icon Links">
+        <li class="nav-item">
+          <a class="nav-link" href="https://github.com/saketkc/pysradb" rel="noopener" target="_blank" title="GitHub">
+            <span><i class="fab fa-github-square"></i></span>
+            <label class="sr-only">GitHub</label>
+          </a>
+        </li>
+      </ul>
+      </div>
+      
+    </div>
+  </div>
+</div>
+    </nav>
+    
+
+    <div class="container-xl">
+      <div class="row">
+          
+            
+            <!-- Only show if we have sidebars configured, else just a small margin  -->
+            <div class="col-12 col-md-3 bd-sidebar"><form class="bd-search d-flex align-items-center" action="../../search.html" method="get">
+  <i class="icon fas fa-search"></i>
+  <input type="search" class="form-control" name="q" id="search-input" placeholder="Search the docs ..." aria-label="Search the docs ..." autocomplete="off" >
+</form><nav class="bd-links" id="bd-docs-nav" aria-label="Main navigation">
+  <div class="bd-toc-item active">
+    
+  </div>
+</nav>
+            </div>
+            
           
 
-          <div class="body" role="main">
+          
+          <div class="d-none d-xl-block col-xl-2 bd-toc">
             
+          </div>
+          
+
+          
+          
+            
+          
+          <main class="col-12 col-md-9 col-xl-7 py-md-5 pl-md-5 pr-md-4 bd-content" role="main">
+              
+              <div>
+                
   <h1>Source code for pysradb.sradb</h1><div class="highlight"><pre>
 <span></span><span class="sd">&quot;&quot;&quot;Methods to interact with SRA&quot;&quot;&quot;</span>
 
-<span class="kn">from</span> <span class="nn">functools</span> <span class="k">import</span> <span class="n">partial</span>
 <span class="kn">import</span> <span class="nn">gzip</span>
-<span class="kn">from</span> <span class="nn">multiprocessing</span> <span class="k">import</span> <span class="n">Pool</span>
 <span class="kn">import</span> <span class="nn">os</span>
 <span class="kn">import</span> <span class="nn">re</span>
 <span class="kn">import</span> <span class="nn">subprocess</span>
 <span class="kn">import</span> <span class="nn">sys</span>
 <span class="kn">import</span> <span class="nn">warnings</span>
-<span class="kn">from</span> <span class="nn">subprocess</span> <span class="k">import</span> <span class="n">PIPE</span>
+<span class="kn">from</span> <span class="nn">functools</span> <span class="kn">import</span> <span class="n">partial</span>
+<span class="kn">from</span> <span class="nn">multiprocessing</span> <span class="kn">import</span> <span class="n">Pool</span>
+<span class="kn">from</span> <span class="nn">subprocess</span> <span class="kn">import</span> <span class="n">PIPE</span>
 
 <span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
 <span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
-<span class="kn">from</span> <span class="nn">tqdm.autonotebook</span> <span class="k">import</span> <span class="n">tqdm</span>
-<span class="kn">from</span> <span class="nn">tqdm.contrib.concurrent</span> <span class="k">import</span> <span class="n">process_map</span>
+<span class="kn">from</span> <span class="nn">tqdm.autonotebook</span> <span class="kn">import</span> <span class="n">tqdm</span>
+<span class="kn">from</span> <span class="nn">tqdm.contrib.concurrent</span> <span class="kn">import</span> <span class="n">process_map</span>
+<span class="kn">from</span> <span class="nn">tqdm.contrib.concurrent</span> <span class="kn">import</span> <span class="n">thread_map</span>
 
-<span class="kn">from</span> <span class="nn">.basedb</span> <span class="k">import</span> <span class="n">BASEdb</span>
-<span class="kn">from</span> <span class="nn">.download</span> <span class="k">import</span> <span class="n">download_file</span>
-<span class="kn">from</span> <span class="nn">.download</span> <span class="k">import</span> <span class="n">get_file_size</span>
-<span class="kn">from</span> <span class="nn">.download</span> <span class="k">import</span> <span class="n">millify</span>
-<span class="kn">from</span> <span class="nn">.filter_attrs</span> <span class="k">import</span> <span class="n">expand_sample_attribute_columns</span>
-<span class="kn">from</span> <span class="nn">.taxid2name</span> <span class="k">import</span> <span class="n">TAXID_TO_NAME</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">_find_aspera_keypath</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">_get_url</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">confirm</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">copyfileobj</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">get_gzip_uncompressed_size</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">mkdir_p</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">order_dataframe</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">path_leaf</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">run_command</span>
-<span class="kn">from</span> <span class="nn">.utils</span> <span class="k">import</span> <span class="n">unique</span>
+<span class="kn">from</span> <span class="nn">.basedb</span> <span class="kn">import</span> <span class="n">BASEdb</span>
+<span class="kn">from</span> <span class="nn">.download</span> <span class="kn">import</span> <span class="n">download_file</span>
+<span class="kn">from</span> <span class="nn">.download</span> <span class="kn">import</span> <span class="n">get_file_size</span>
+<span class="kn">from</span> <span class="nn">.download</span> <span class="kn">import</span> <span class="n">millify</span>
+<span class="kn">from</span> <span class="nn">.filter_attrs</span> <span class="kn">import</span> <span class="n">expand_sample_attribute_columns</span>
+<span class="kn">from</span> <span class="nn">.taxid2name</span> <span class="kn">import</span> <span class="n">TAXID_TO_NAME</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">_find_aspera_keypath</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">_get_url</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">confirm</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">copyfileobj</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">get_gzip_uncompressed_size</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">mkdir_p</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">order_dataframe</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">path_leaf</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">run_command</span>
+<span class="kn">from</span> <span class="nn">.utils</span> <span class="kn">import</span> <span class="n">unique</span>
 
 <span class="n">warnings</span><span class="o">.</span><span class="n">simplefilter</span><span class="p">(</span><span class="n">action</span><span class="o">=</span><span class="s2">&quot;ignore&quot;</span><span class="p">,</span> <span class="n">category</span><span class="o">=</span><span class="ne">FutureWarning</span><span class="p">)</span>
 
@@ -111,12 +282,12 @@
     <span class="n">mkdir_p</span><span class="p">(</span><span class="n">srx_dir</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">use_ascp</span><span class="p">:</span>
 
-        <span class="n">cmd</span> <span class="o">=</span> <span class="n">ASCP_CMD_PREFIX</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;ascp&quot;</span><span class="p">,</span> <span class="n">ascp_bin</span><span class="p">)</span>
+        <span class="n">ascp</span> <span class="o">=</span> <span class="n">ASCP_CMD_PREFIX</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;ascp&quot;</span><span class="p">,</span> <span class="n">ascp_bin</span><span class="p">)</span>
         <span class="n">ena_cols</span> <span class="o">=</span> <span class="p">[</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">list</span><span class="p">(</span><span class="n">record</span><span class="o">.</span><span class="n">keys</span><span class="p">())</span> <span class="k">if</span> <span class="s2">&quot;ena_fastq_ftp&quot;</span> <span class="ow">in</span> <span class="n">x</span><span class="p">]</span>
         <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">ena_cols</span><span class="p">:</span>
             <span class="n">download_url</span> <span class="o">=</span> <span class="n">record</span><span class="p">[</span><span class="n">col</span><span class="p">]</span>
             <span class="n">cmd</span> <span class="o">=</span> <span class="s2">&quot;</span><span class="si">{}</span><span class="s2"> </span><span class="si">{}</span><span class="s2"> </span><span class="si">{}</span><span class="s2"> </span><span class="si">{}</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span>
-                <span class="n">cmd</span><span class="p">,</span> <span class="n">_find_aspera_keypath</span><span class="p">(</span><span class="n">ascp_dir</span><span class="p">),</span> <span class="n">download_url</span><span class="p">,</span> <span class="n">srx_dir</span>
+                <span class="n">ascp</span><span class="p">,</span> <span class="n">_find_aspera_keypath</span><span class="p">(</span><span class="n">ascp_dir</span><span class="p">),</span> <span class="n">download_url</span><span class="p">,</span> <span class="n">srx_dir</span>
             <span class="p">)</span>
             <span class="n">run_command</span><span class="p">(</span><span class="n">cmd</span><span class="p">,</span> <span class="n">verbose</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
@@ -251,7 +422,7 @@
 
 
 <div class="viewcode-block" id="SRAdb"><a class="viewcode-back" href="../../pysradb.html#pysradb.sradb.SRAdb">[docs]</a><span class="k">class</span> <span class="nc">SRAdb</span><span class="p">(</span><span class="n">BASEdb</span><span class="p">):</span>
-    <span class="k">def</span> <span class="nf">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sqlite_file</span><span class="p">):</span>
+    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sqlite_file</span><span class="p">):</span>
         <span class="sd">&quot;&quot;&quot;Initialize SRAdb.</span>
 
 <span class="sd">        Parameters</span>
@@ -1303,22 +1474,21 @@
             <span class="k">return</span> <span class="kc">None</span>
         <span class="k">return</span> <span class="nb">str</span><span class="p">(</span><span class="n">urls</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
 
-    <span class="k">def</span> <span class="nf">_select_best_url</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">url_list</span><span class="p">,</span> <span class="n">row</span><span class="p">):</span>
-        <span class="k">for</span> <span class="n">url</span> <span class="ow">in</span> <span class="n">url_list</span><span class="p">:</span>
-            <span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">])</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;https&quot;</span><span class="p">):</span>
-                <span class="k">return</span> <span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">]</span>
-        <span class="k">for</span> <span class="n">url</span> <span class="ow">in</span> <span class="n">url_list</span><span class="p">:</span>
-            <span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">])</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;ftp&quot;</span><span class="p">):</span>
-                <span class="k">return</span> <span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">]</span>
+    <span class="k">def</span> <span class="nf">_select_best_url</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">url_list</span><span class="p">,</span> <span class="n">row</span><span class="p">,</span> <span class="n">use_ascp</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">use_ascp</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">url</span> <span class="ow">in</span> <span class="n">url_list</span><span class="p">:</span>
+                <span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">])</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;fasp&quot;</span><span class="p">):</span>
+                    <span class="k">return</span> <span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">]</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">url</span> <span class="ow">in</span> <span class="n">url_list</span><span class="p">:</span>
+                <span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">])</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;http&quot;</span><span class="p">):</span>
+                    <span class="k">return</span> <span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">]</span>
+            <span class="k">for</span> <span class="n">url</span> <span class="ow">in</span> <span class="n">url_list</span><span class="p">:</span>
+                <span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">])</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;ftp&quot;</span><span class="p">):</span>
+                    <span class="k">return</span> <span class="n">row</span><span class="p">[</span><span class="n">url</span><span class="p">]</span>
         <span class="k">return</span> <span class="kc">None</span>
 
-    <span class="k">def</span> <span class="nf">_select_valid_aspera_url</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">aspera_cols</span><span class="p">,</span> <span class="n">row</span><span class="p">):</span>
-        <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">aspera_cols</span><span class="p">:</span>
-            <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="ow">and</span> <span class="s2">&quot;fasp&quot;</span> <span class="ow">in</span> <span class="n">row</span><span class="p">[</span><span class="n">col</span><span class="p">]:</span>
-                <span class="k">return</span> <span class="n">row</span><span class="p">[</span><span class="n">col</span><span class="p">]</span>
-        <span class="k">return</span> <span class="s2">&quot;&quot;</span>
-
-    <span class="k">def</span> <span class="nf">_format_dataframe_for_download</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">df</span><span class="p">,</span> <span class="n">url_column</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+    <span class="k">def</span> <span class="nf">_format_dataframe_for_download</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">df</span><span class="p">,</span> <span class="n">url_column</span><span class="p">,</span> <span class="n">use_ascp</span><span class="p">):</span>
         <span class="sd">&quot;&quot;&quot;Format a dataframe as input for pysradb download.</span>
 
 <span class="sd">        This method formats the input dataframe into the sradb.download</span>
@@ -1326,13 +1496,20 @@
 <span class="sd">        First, the columns &quot;study_accession&quot;, &quot;experiment_accession&quot;, and</span>
 <span class="sd">        &quot;run_accession&quot; will be identified.</span>
 <span class="sd">        Next, this method will attempt to find the download url</span>
-<span class="sd">        corresponding to each run_accession. If url_column is supplied, the</span>
-<span class="sd">        URL in the column will be registered. Otherwise, the method looks</span>
-<span class="sd">        for a column header in the dataframe that matches the regex</span>
+<span class="sd">        corresponding to each run_accession.</span>
+<span class="sd">        If url_column is supplied, the column will be used if found.</span>
+<span class="sd">        If url_column is not supplied or not found, the method looks</span>
+<span class="sd">        for column headers in the dataframe that matches the regex</span>
 <span class="sd">        string &quot;.*sra.*(url|ftp|galaxy).*&quot;, which looks for a column header</span>
 <span class="sd">        that contains &quot;sra&quot;, as well as either &quot;url&quot;, &quot;ftp&quot; or &quot;galaxy&quot;</span>
-<span class="sd">        after &quot;sra&quot;. (case insensitive). The url column will then be</span>
-<span class="sd">        renamed as &quot;srapath_url&quot;.</span>
+<span class="sd">        after &quot;sra&quot;. (case insensitive). If use_ascp is true, the program</span>
+<span class="sd">        will look for known columns containing ascp links instead.</span>
+
+<span class="sd">        All matching columns will be</span>
+<span class="sd">        returned for the user to select the url column to use. Additionally,</span>
+<span class="sd">        the column &quot;recommended_url&quot; is returned as well, which ensures as</span>
+<span class="sd">        much as possible that the column contains url links for every run</span>
+<span class="sd">        accession.</span>
 <span class="sd">        If any of &quot;study_accession&quot;, &quot;experiment_accession&quot;,</span>
 <span class="sd">        &quot;run_accession&quot; or &quot;srapath_url&quot; is missing, a</span>
 <span class="sd">        MissingDataFrameColumnsException will be raised.</span>
@@ -1345,8 +1522,12 @@
 <span class="sd">        url_column: str</span>
 <span class="sd">            name of the dataframe column header that contains download</span>
 <span class="sd">            urls, or a regex matching the expected column header.</span>
-<span class="sd">            Defaults to None, in which case the regex</span>
-<span class="sd">            &quot;.*sra.*(url|ftp|galaxy).*&quot; will be used.</span>
+<span class="sd">            if url_column == None, the regex &quot;.*sra.*(url|ftp|galaxy).*&quot;</span>
+<span class="sd">            will be used.</span>
+<span class="sd">        use_ascp: bool</span>
+<span class="sd">            whether ascp is used. If true and url_column is invalid or not</span>
+<span class="sd">            specified, the program will look for known columns containing</span>
+<span class="sd">            ascp links (containing &quot;aspera&quot; or &quot;fasta&quot;)</span>
 
 <span class="sd">        Returns</span>
 <span class="sd">        -------</span>
@@ -1362,63 +1543,85 @@
                 <span class="n">missing_columns</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">accession_column</span><span class="p">)</span>
         <span class="c1"># Special case for SraSearch</span>
         <span class="n">run_count</span> <span class="o">=</span> <span class="mi">1</span>  <span class="c1"># each row in the df contains at most 1 run_accession</span>
-        <span class="k">while</span> <span class="n">f</span><span class="s2">&quot;run_</span><span class="si">{run_count}</span><span class="s2">_accession&quot;</span> <span class="ow">in</span> <span class="n">df_columns</span><span class="p">:</span>
+        <span class="k">while</span> <span class="sa">f</span><span class="s2">&quot;run_</span><span class="si">{run_count}</span><span class="s2">_accession&quot;</span> <span class="ow">in</span> <span class="n">df_columns</span><span class="p">:</span>
             <span class="n">run_count</span> <span class="o">+=</span> <span class="mi">1</span>
         <span class="k">if</span> <span class="n">missing_columns</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;run_accession&quot;</span><span class="p">]</span> <span class="ow">and</span> <span class="n">run_count</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">:</span>
             <span class="n">missing_columns</span><span class="o">.</span><span class="n">clear</span><span class="p">()</span>
             <span class="n">accession_columns</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;run_1_accession&quot;</span>
-        <span class="k">if</span> <span class="n">url_column</span><span class="p">:</span>
-            <span class="k">if</span> <span class="n">url_column</span> <span class="ow">in</span> <span class="n">df_columns</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">url_column</span> <span class="ow">and</span> <span class="n">url_column</span> <span class="ow">in</span> <span class="n">df_columns</span><span class="p">:</span>
+            <span class="n">formatted_df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">accession_columns</span> <span class="o">+</span> <span class="p">[</span><span class="n">url_column</span><span class="p">])]</span>
+            <span class="n">formatted_df</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span>
+                <span class="p">{</span><span class="s2">&quot;run_1_accession&quot;</span><span class="p">:</span> <span class="s2">&quot;run_accession&quot;</span><span class="p">},</span>
+                <span class="n">inplace</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+            <span class="p">)</span>
+        <span class="k">elif</span> <span class="n">use_ascp</span> <span class="ow">and</span> <span class="n">run_count</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+            <span class="c1"># Add aspera columns, if they exist(for EnaSearch/metadata)</span>
+            <span class="n">possible_aspera_cols</span> <span class="o">=</span> <span class="p">[</span>
+                <span class="s2">&quot;fastq_aspera&quot;</span><span class="p">,</span>
+                <span class="s2">&quot;sra_aspera&quot;</span><span class="p">,</span>
+                <span class="s2">&quot;submitted_aspera&quot;</span><span class="p">,</span>
+                <span class="s2">&quot;ena_fastq_ftp&quot;</span><span class="p">,</span>
+            <span class="p">]</span>
+            <span class="n">aspera_cols</span> <span class="o">=</span> <span class="p">[]</span>
+            <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">possible_aspera_cols</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">df_columns</span><span class="p">:</span>
+                    <span class="n">aspera_cols</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">col</span><span class="p">)</span>
+            <span class="n">formatted_df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span>
+                <span class="p">:,</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">accession_columns</span> <span class="o">+</span> <span class="n">aspera_cols</span><span class="p">)</span>
+            <span class="p">]</span><span class="o">.</span><span class="n">rename</span><span class="p">({</span><span class="s2">&quot;run_1_accession&quot;</span><span class="p">:</span> <span class="s2">&quot;run_accession&quot;</span><span class="p">})</span>
 
-                <span class="n">formatted_df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span>
-                    <span class="p">:,</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">accession_columns</span> <span class="o">+</span> <span class="p">[</span><span class="n">url_column</span><span class="p">])</span>
-                <span class="p">]</span>
-                <span class="n">formatted_df</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span>
-                    <span class="p">{</span><span class="s2">&quot;run_1_accession&quot;</span><span class="p">:</span> <span class="s2">&quot;run_accession&quot;</span><span class="p">,</span> <span class="n">url_column</span><span class="p">:</span> <span class="s2">&quot;srapath_url&quot;</span><span class="p">},</span>
-                    <span class="n">inplace</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
-                <span class="p">)</span>
-            <span class="k">else</span><span class="p">:</span>
-                <span class="n">formatted_df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">accession_columns</span><span class="p">)]</span>
-                <span class="nb">print</span><span class="p">(</span>
-                    <span class="n">f</span><span class="s2">&quot;The URL column: </span><span class="si">{url_column}</span><span class="s2"> is not found.</span><span class="se">\n</span><span class="s2">&quot;</span>
-                    <span class="s2">&quot;Generating default download URL for each run accession...</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">,</span>
-                    <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
-                <span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">run_dfs</span> <span class="o">=</span> <span class="p">[]</span>
             <span class="n">url_regex</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">&quot;.*sra.*(url|ftp|galaxy).*&quot;</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">IGNORECASE</span><span class="p">)</span>
             <span class="n">matched_cols</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">filter</span><span class="p">(</span><span class="n">url_regex</span><span class="o">.</span><span class="n">match</span><span class="p">,</span> <span class="n">df_columns</span><span class="p">))</span>
             <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">run_count</span><span class="p">):</span>
                 <span class="n">url_list</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span>
-                    <span class="nb">filter</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="n">f</span><span class="s2">&quot;run_</span><span class="si">{i}</span><span class="s2">&quot;</span><span class="p">),</span> <span class="n">matched_cols</span><span class="p">)</span>
+                    <span class="nb">filter</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;run_</span><span class="si">{i}</span><span class="s2">&quot;</span><span class="p">),</span> <span class="n">matched_cols</span><span class="p">)</span>
                 <span class="p">)</span>
-                <span class="n">df</span><span class="p">[</span><span class="s2">&quot;srapath_url&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
-                    <span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_select_best_url</span><span class="p">(</span><span class="n">url_list</span><span class="p">,</span> <span class="n">row</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span>
+                <span class="n">df</span><span class="p">[</span><span class="s2">&quot;recommended_url&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+                    <span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_select_best_url</span><span class="p">(</span><span class="n">url_list</span><span class="p">,</span> <span class="n">row</span><span class="p">,</span> <span class="n">use_ascp</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span>
                 <span class="p">)</span>
+
+                <span class="k">def</span> <span class="nf">remove_unusable_urls</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">use_ascp</span><span class="p">):</span>
+                    <span class="k">if</span> <span class="n">use_ascp</span><span class="p">:</span>
+                        <span class="k">if</span> <span class="n">url</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;fasp&quot;</span><span class="p">):</span>
+                            <span class="k">return</span> <span class="n">url</span>
+                    <span class="k">else</span><span class="p">:</span>
+                        <span class="k">if</span> <span class="n">url</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;http&quot;</span><span class="p">)</span> <span class="ow">or</span> <span class="n">url</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;ftp&quot;</span><span class="p">):</span>
+                            <span class="k">return</span> <span class="n">url</span>
+                    <span class="k">return</span> <span class="kc">None</span>
+
+                <span class="k">for</span> <span class="n">url_c</span> <span class="ow">in</span> <span class="n">url_list</span><span class="p">:</span>
+                    <span class="n">df</span><span class="p">[</span><span class="n">url_c</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">url_c</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+                        <span class="k">lambda</span> <span class="n">url</span><span class="p">:</span> <span class="n">remove_unusable_urls</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">use_ascp</span><span class="p">)</span>
+                    <span class="p">)</span>
                 <span class="n">expected_columns</span> <span class="o">=</span> <span class="p">[</span>
                     <span class="s2">&quot;study_accession&quot;</span><span class="p">,</span>
                     <span class="s2">&quot;experiment_accession&quot;</span><span class="p">,</span>
-                    <span class="n">f</span><span class="s2">&quot;run_</span><span class="si">{i}</span><span class="s2">_accession&quot;</span><span class="p">,</span>
-                    <span class="s2">&quot;srapath_url&quot;</span><span class="p">,</span>
-                <span class="p">]</span>
+                    <span class="sa">f</span><span class="s2">&quot;run_</span><span class="si">{i}</span><span class="s2">_accession&quot;</span><span class="p">,</span>
+                    <span class="s2">&quot;recommended_url&quot;</span><span class="p">,</span>
+                <span class="p">]</span> <span class="o">+</span> <span class="n">url_list</span>
                 <span class="n">run_df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">expected_columns</span><span class="p">)]</span>
-                <span class="n">run_df</span> <span class="o">=</span> <span class="n">run_df</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="n">f</span><span class="s2">&quot;run_</span><span class="si">{i}</span><span class="s2">_accession&quot;</span><span class="p">:</span> <span class="s2">&quot;run_accession&quot;</span><span class="p">})</span>
+                <span class="n">run_df</span> <span class="o">=</span> <span class="n">run_df</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="sa">f</span><span class="s2">&quot;run_</span><span class="si">{i}</span><span class="s2">_accession&quot;</span><span class="p">:</span> <span class="s2">&quot;run_accession&quot;</span><span class="p">})</span>
                 <span class="n">run_dfs</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">run_df</span><span class="p">)</span>
             <span class="k">if</span> <span class="n">run_count</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
-                <span class="n">df</span><span class="p">[</span><span class="s2">&quot;srapath_url&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
-                    <span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_select_best_url</span><span class="p">(</span><span class="n">matched_cols</span><span class="p">,</span> <span class="n">row</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span>
-                <span class="p">)</span>
                 <span class="n">expected_columns</span> <span class="o">=</span> <span class="p">[</span>
                     <span class="s2">&quot;study_accession&quot;</span><span class="p">,</span>
                     <span class="s2">&quot;experiment_accession&quot;</span><span class="p">,</span>
                     <span class="s2">&quot;run_accession&quot;</span><span class="p">,</span>
-                    <span class="s2">&quot;srapath_url&quot;</span><span class="p">,</span>
+                    <span class="s2">&quot;recommended_url&quot;</span><span class="p">,</span>
                 <span class="p">]</span>
+                <span class="n">df</span><span class="p">[</span><span class="s2">&quot;recommended_url&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+                    <span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_select_best_url</span><span class="p">(</span><span class="n">matched_cols</span><span class="p">,</span> <span class="n">row</span><span class="p">,</span> <span class="n">use_ascp</span><span class="p">),</span>
+                    <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+                <span class="p">)</span>
+
                 <span class="n">run_dfs</span> <span class="o">=</span> <span class="p">[</span><span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">expected_columns</span><span class="p">)]]</span>
             <span class="n">formatted_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">(</span><span class="n">run_dfs</span><span class="p">)</span>
+            <span class="n">formatted_df</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">&quot;all&quot;</span><span class="p">)</span>
             <span class="k">if</span> <span class="ow">not</span> <span class="n">matched_cols</span><span class="p">:</span>
                 <span class="nb">print</span><span class="p">(</span>
-                    <span class="n">f</span><span class="s2">&quot;No URL column matching the URL regex .*sra.*(url|ftp|galaxy).* is found.</span><span class="se">\n</span><span class="s2">&quot;</span>
+                    <span class="sa">f</span><span class="s2">&quot;No URL column is found.</span><span class="se">\n</span><span class="s2">&quot;</span>
                     <span class="s2">&quot;You may wish to re-run your query with either</span><span class="se">\n</span><span class="s2">&quot;</span>
                     <span class="s2">&quot;pysradb metadata --detailed </span><span class="se">\n</span><span class="s2">&quot;</span>
                     <span class="s2">&quot;or </span><span class="se">\n</span><span class="s2">&quot;</span>
@@ -1430,28 +1633,15 @@
             <span class="n">sys</span><span class="o">.</span><span class="n">stderr</span><span class="o">.</span><span class="n">write</span><span class="p">(</span>
                 <span class="s2">&quot;</span><span class="se">\n</span><span class="s2">pysradb download is unable to run:</span><span class="se">\n</span><span class="s2">&quot;</span>
                 <span class="s2">&quot;The following required columns are missing from the input DataFrame:</span><span class="se">\n</span><span class="s2">&quot;</span>
-                <span class="n">f</span><span class="s2">&quot;</span><span class="si">{missing_columns}</span><span class="se">\n\n</span><span class="s2">&quot;</span>
+                <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{missing_columns}</span><span class="se">\n\n</span><span class="s2">&quot;</span>
                 <span class="s2">&quot;Please run your query with either</span><span class="se">\n</span><span class="s2">&quot;</span>
                 <span class="s2">&quot;pysradb metadata --detailed </span><span class="se">\n</span><span class="s2">&quot;</span>
+                <span class="s2">&quot;or </span><span class="se">\n</span><span class="s2">&quot;</span>
+                <span class="s2">&quot;pysradb search --detailed</span><span class="se">\n</span><span class="s2">&quot;</span>
                 <span class="s2">&quot;or </span><span class="se">\n</span><span class="s2">&quot;</span>
                 <span class="s2">&quot;pysradb search -v 3</span><span class="se">\n</span><span class="s2">&quot;</span>
             <span class="p">)</span>
             <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-        <span class="c1"># Add aspera columns, if they exist(for EnaSearch/metadata)</span>
-        <span class="n">possible_aspera_cols</span> <span class="o">=</span> <span class="p">[</span>
-            <span class="s2">&quot;fastq_aspera&quot;</span><span class="p">,</span>
-            <span class="s2">&quot;sra_aspera&quot;</span><span class="p">,</span>
-            <span class="s2">&quot;submitted_aspera&quot;</span><span class="p">,</span>
-            <span class="s2">&quot;ena_fastq_ftp&quot;</span><span class="p">,</span>
-        <span class="p">]</span>
-        <span class="n">aspera_cols</span> <span class="o">=</span> <span class="p">[]</span>
-        <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">possible_aspera_cols</span><span class="p">:</span>
-            <span class="k">if</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">df_columns</span><span class="p">:</span>
-                <span class="n">aspera_cols</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">col</span><span class="p">)</span>
-        <span class="k">if</span> <span class="n">aspera_cols</span><span class="p">:</span>
-            <span class="n">formatted_df</span><span class="p">[</span><span class="s2">&quot;ena_fastq_ftp&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
-                <span class="k">lambda</span> <span class="n">r</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_select_valid_aspera_url</span><span class="p">(</span><span class="n">aspera_cols</span><span class="p">,</span> <span class="n">r</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span>
-            <span class="p">)</span>
         <span class="k">return</span> <span class="n">formatted_df</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span>
             <span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;study_accession&quot;</span><span class="p">,</span> <span class="s2">&quot;experiment_accession&quot;</span><span class="p">,</span> <span class="s2">&quot;run_accession&quot;</span><span class="p">]</span>
         <span class="p">)</span>
@@ -1503,10 +1693,25 @@
                     <span class="o">+</span> <span class="s2">&quot;You can supress this message by using `--use-wget` flag</span><span class="se">\n</span><span class="s2">&quot;</span>
                     <span class="o">+</span> <span class="s2">&quot;Continuing with wget ...</span><span class="se">\n\n</span><span class="s2">&quot;</span>
                 <span class="p">)</span>
+                <span class="n">use_ascp</span> <span class="o">=</span> <span class="kc">False</span>
             <span class="k">else</span><span class="p">:</span>
                 <span class="n">ascp_bin</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">ascp_dir</span><span class="p">,</span> <span class="s2">&quot;connect&quot;</span><span class="p">,</span> <span class="s2">&quot;bin&quot;</span><span class="p">,</span> <span class="s2">&quot;ascp&quot;</span><span class="p">)</span>
         <span class="c1"># Does the necessary column formatting for the dataframe</span>
-        <span class="n">df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_format_dataframe_for_download</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span> <span class="n">url_col</span><span class="p">)</span>
+        <span class="n">df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_format_dataframe_for_download</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span> <span class="n">url_col</span><span class="p">,</span> <span class="n">use_ascp</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">url_col</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;The supplied url column &quot;</span><span class="si">{url_col}</span><span class="s1">&quot; cannot be found.</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+            <span class="n">url_col</span> <span class="o">=</span> <span class="s2">&quot;recommended_url&quot;</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">skip_confirmation</span><span class="p">:</span>
+                <span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_colwidth&quot;</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+                <span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">justify</span><span class="o">=</span><span class="s2">&quot;left&quot;</span><span class="p">,</span> <span class="n">col_space</span><span class="o">=</span><span class="mi">0</span><span class="p">))</span>
+                <span class="nb">print</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">linesep</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+                <span class="k">if</span> <span class="ow">not</span> <span class="n">confirm</span><span class="p">(</span><span class="s2">&quot;Use recommended_url instead?&quot;</span><span class="p">):</span>
+                    <span class="n">url_col</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Please enter an url column to use:  &quot;</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Using recommended_url instead.</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">url_col</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Missing url columns!&quot;</span><span class="p">)</span>
+
         <span class="k">if</span> <span class="n">filter_by_srx</span><span class="p">:</span>
             <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">filter_by_srx</span><span class="p">,</span> <span class="nb">str</span><span class="p">):</span>
                 <span class="n">filter_by_srx</span> <span class="o">=</span> <span class="p">[</span><span class="n">filter_by_srx</span><span class="p">]</span>
@@ -1526,24 +1731,15 @@
         <span class="p">)</span>
         <span class="n">ena_columns</span> <span class="o">=</span> <span class="p">[</span><span class="n">col</span> <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span> <span class="k">if</span> <span class="s2">&quot;ena&quot;</span> <span class="ow">in</span> <span class="n">col</span><span class="p">]</span>
         <span class="n">df</span><span class="p">[</span><span class="s2">&quot;out_dir&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">out_dir</span>
-        <span class="n">download_list</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span>
-            <span class="p">[</span>
-                <span class="s2">&quot;study_accession&quot;</span><span class="p">,</span>
-                <span class="s2">&quot;experiment_accession&quot;</span><span class="p">,</span>
-                <span class="s2">&quot;run_accession&quot;</span><span class="p">,</span>
-                <span class="s2">&quot;download_url&quot;</span><span class="p">,</span>
-                <span class="s2">&quot;srapath_url&quot;</span><span class="p">,</span>
-            <span class="p">]</span>
-            <span class="o">+</span> <span class="n">ena_columns</span>
-        <span class="p">]</span><span class="o">.</span><span class="n">values</span>
         <span class="k">if</span> <span class="ow">not</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">):</span>
             <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Could not locate </span><span class="si">{}</span><span class="s2"> in db&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">srp</span><span class="p">))</span>
             <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
         <span class="k">if</span> <span class="ow">not</span> <span class="n">use_ascp</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Checking download URLs&quot;</span><span class="p">)</span>
-            <span class="n">df</span><span class="p">[</span><span class="s2">&quot;filesize&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">get_file_size</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Checking download URLs&quot;</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+            <span class="n">df</span><span class="p">[</span><span class="s2">&quot;filesize&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">get_file_size</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">url_col</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
             <span class="n">df</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;filesize&quot;</span><span class="p">])</span>
             <span class="n">total_file_size</span> <span class="o">=</span> <span class="n">millify</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">&quot;filesize&quot;</span><span class="p">]))</span>
+            <span class="n">df</span><span class="p">[</span><span class="s2">&quot;filesize&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">&quot;filesize&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">millify</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
             <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The following files will be downloaded: </span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
             <span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_colwidth&quot;</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>
             <span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">justify</span><span class="o">=</span><span class="s2">&quot;left&quot;</span><span class="p">,</span> <span class="n">col_space</span><span class="o">=</span><span class="mi">0</span><span class="p">))</span>
@@ -1553,7 +1749,8 @@
             <span class="k">if</span> <span class="ow">not</span> <span class="n">skip_confirmation</span><span class="p">:</span>
                 <span class="k">if</span> <span class="ow">not</span> <span class="n">confirm</span><span class="p">(</span><span class="s2">&quot;Start download? &quot;</span><span class="p">):</span>
                     <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-        <span class="n">process_map</span><span class="p">(</span>
+        <span class="n">df</span><span class="p">[</span><span class="s2">&quot;srapath_url&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">url_col</span><span class="p">]</span>
+        <span class="n">thread_map</span><span class="p">(</span>
             <span class="n">partial</span><span class="p">(</span>
                 <span class="n">_handle_download</span><span class="p">,</span>
                 <span class="n">use_ascp</span><span class="o">=</span><span class="n">use_ascp</span><span class="p">,</span>
@@ -1567,76 +1764,36 @@
         <span class="k">return</span> <span class="n">df</span></div></div>
 </pre></div>
 
-          </div>
+              </div>
+              
+              
+              <!-- Previous / next buttons -->
+<div class='prev-next-area'>
+</div>
+              
+          </main>
           
-        </div>
+
       </div>
-      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
-        <div class="sphinxsidebarwrapper">
-<h1 class="logo"><a href="../../index.html">pysradb</a></h1>
-
-
-
-
-
-
-
-
-<h3>Navigation</h3>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="../../quickstart.html">Quickstart</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../cmdline.html">CLI Tutorial</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../python-api-usage.html">Python API Usage</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../usage_scenarios.html">Usage Scenarios</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../commands.html">pysradb API Documentation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../modules.html">pysradb modules</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../contributing.html">Contributing</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../authors.html">Credits</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../history.html">History</a></li>
-</ul>
-
-<div class="relations">
-<h3>Related Topics</h3>
-<ul>
-  <li><a href="../../index.html">Documentation overview</a><ul>
-  <li><a href="../index.html">Module code</a><ul>
-  </ul></li>
-  </ul></li>
-</ul>
-</div>
-<div id="searchbox" style="display: none" role="search">
-  <h3 id="searchlabel">Quick search</h3>
-    <div class="searchformwrapper">
-    <form class="search" action="../../search.html" method="get">
-      <input type="text" name="q" aria-labelledby="searchlabel" />
-      <input type="submit" value="Go" />
-    </form>
     </div>
-</div>
-<script>$('#searchbox').show(0);</script>
-
-
-
-
-
-
-
-
-        </div>
-      </div>
-      <div class="clearer"></div>
-    </div>
-    <div class="footer">
-      &copy;2018, Saket Choudhary.
-      
-      |
-      Powered by <a href="http://sphinx-doc.org/">Sphinx 3.2.1</a>
-      &amp; <a href="https://github.com/bitprophet/alabaster">Alabaster 0.7.12</a>
-      
-    </div>
-
+  
+  <script src="../../_static/js/index.be7d3bbb2ef33a8344ce.js"></script>
+<footer class="footer mt-5 mt-md-0">
+  <div class="container">
     
-
+    <div class="footer-item">
+      <p class="copyright">
+    &copy; Copyright 2021, Saket Choudhary.<br>
+</p>
+    </div>
     
+    <div class="footer-item">
+      <p class="sphinx-version">
+Created using <a href="http://sphinx-doc.org/">Sphinx</a> 4.2.0.<br>
+</p>
+    </div>
+    
+  </div>
+</footer>
   </body>
 </html>
